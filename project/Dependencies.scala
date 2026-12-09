@@ -225,7 +225,7 @@ object Dependencies {
       )
   )
 
-  val GeodeVersion = "1.15.4"
+  val GeodeVersion = "1.15.6"
 
   val Geode = Seq(
     libraryDependencies ++=
