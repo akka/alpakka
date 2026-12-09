@@ -326,7 +326,7 @@ object Dependencies {
   )
 
   val HBase = {
-    val hbaseVersion = "2.6.6"
+    val hbaseVersion = "2.6.7"
     val hadoopVersion = "3.5.0"
     Seq(
       libraryDependencies ++= Seq(
