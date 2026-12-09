@@ -301,7 +301,7 @@ object Dependencies {
     // see Akka gRPC version in plugins.sbt
     libraryDependencies ++= Seq(
         // https://github.com/googleapis/google-cloud-java/blob/main/java-pubsub/proto-google-cloud-pubsub-v1/pom.xml#L7
-        "com.google.cloud" % "google-cloud-pubsub" % "1.159.0" % "protobuf-src",
+        "com.google.cloud" % "google-cloud-pubsub" % "1.161.0" % "protobuf-src",
         "io.grpc" % "grpc-auth" % akka.grpc.gen.BuildInfo.grpcVersion,
         // https://github.com/googleapis/google-auth-library-java
         "com.google.auth" % "google-auth-library-oauth2-http" % GoogleAuthVersion,
