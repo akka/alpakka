@@ -19,7 +19,7 @@ object Dependencies {
   val InfluxDBJavaVersion = "2.15"
 
   // https://github.com/aws/aws-sdk-java-v2
-  val AwsSdk2Version = "2.55.16"
+  val AwsSdk2Version = "2.59.9"
   val AwsSpiAkkaHttpVersion = "1.0.1"
   val AwsSpiAkkaHttp = Seq(
     // Its http-client-spi 2.11.4 would win in Maven over the newer one from the AWS SDK, so take that from the SDK.
