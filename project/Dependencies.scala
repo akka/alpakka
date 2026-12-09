@@ -390,7 +390,8 @@ object Dependencies {
       ) ++ Seq(
         "software.amazon.awssdk" % "kinesis" % AwsSdk2Version, // ApacheV2
         "software.amazon.awssdk" % "firehose" % AwsSdk2Version, // ApacheV2
-        "software.amazon.kinesis" % "amazon-kinesis-client" % "2.7.4", // ApacheV2
+        // pinned: newer versions (e.g. 2.7.4) require protobuf-java 4.x, see KinesisProtobufJavaVersion (also pinned in .scala-steward.conf)
+        "software.amazon.kinesis" % "amazon-kinesis-client" % "2.4.8", // ApacheV2
         "com.google.protobuf" % "protobuf-java" % KinesisProtobufJavaVersion // CVE in older transitive dependency
       ).map(
         _.excludeAll(
