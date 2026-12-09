@@ -195,7 +195,7 @@ object Dependencies {
 
   val File = Seq(
     libraryDependencies ++= Seq(
-        "com.google.jimfs" % "jimfs" % "1.3.1" % Test // ApacheV2
+        "com.google.jimfs" % "jimfs" % "1.3.2" % Test // ApacheV2
       )
   )
 
@@ -225,7 +225,7 @@ object Dependencies {
       )
   )
 
-  val GeodeVersion = "1.15.4"
+  val GeodeVersion = "1.15.6"
 
   val Geode = Seq(
     libraryDependencies ++=
@@ -360,7 +360,7 @@ object Dependencies {
   val JakartaJms = Seq(
     libraryDependencies ++= Seq(
         "jakarta.jms" % "jakarta.jms-api" % "3.1.0", // Eclipse Public License 2.0 + + GPLv2
-        ("org.apache.activemq" % "artemis-jakarta-server" % "2.38.0" % Test),
+        ("org.apache.activemq" % "artemis-jakarta-server" % "2.57.0" % Test),
         ("org.apache.activemq" % "artemis-jakarta-client" % "2.38.0" % Test)
       ) ++ Mockito
   )
@@ -369,8 +369,8 @@ object Dependencies {
     libraryDependencies ++= Seq(
         "javax.jms" % "javax.jms-api" % "2.0.1" % Provided, // CDDL + GPLv2
         "com.ibm.mq" % "com.ibm.mq.allclient" % "9.4.5.1" % Test, // IBM International Program License Agreement https://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/messaging/mqdev/maven/licenses/L-APIG-AZYF2E/LI_en.html
-        "org.apache.activemq" % "activemq-broker" % "5.19.9" % Test, // ApacheV2
-        "org.apache.activemq" % "activemq-client" % "5.19.9" % Test, // ApacheV2
+        "org.apache.activemq" % "activemq-broker" % "5.19.12" % Test, // ApacheV2
+        "org.apache.activemq" % "activemq-client" % "5.19.12" % Test, // ApacheV2
         "io.github.sullis" %% "jms-testkit" % "1.0.4" % Test // ApacheV2
       ) ++ Mockito,
     // Having JBoss as a first resolver is a workaround for https://github.com/coursier/coursier/issues/200
@@ -390,6 +390,7 @@ object Dependencies {
       ) ++ Seq(
         "software.amazon.awssdk" % "kinesis" % AwsSdk2Version, // ApacheV2
         "software.amazon.awssdk" % "firehose" % AwsSdk2Version, // ApacheV2
+        // pinned: newer versions (e.g. 2.7.4) require protobuf-java 4.x, see KinesisProtobufJavaVersion (also pinned in .scala-steward.conf)
         "software.amazon.kinesis" % "amazon-kinesis-client" % "2.4.8", // ApacheV2
         "com.google.protobuf" % "protobuf-java" % KinesisProtobufJavaVersion // CVE in older transitive dependency
       ).map(
@@ -442,7 +443,7 @@ object Dependencies {
         "com.typesafe.akka" %% "akka-http-xml" % AkkaHttpVersion,
         "software.amazon.awssdk" % "auth" % AwsSdk2Version,
         // in-memory filesystem for file related tests
-        "com.google.jimfs" % "jimfs" % "1.3.1" % Test, // ApacheV2
+        "com.google.jimfs" % "jimfs" % "1.3.2" % Test, // ApacheV2
         wiremock
       )
   )
@@ -510,8 +511,8 @@ object Dependencies {
 
   val UnixDomainSocket = Seq(
     libraryDependencies ++= Seq(
-        "com.github.jnr" % "jffi" % "1.3.15", // classifier "complete", // Is the classifier needed anymore?
-        "com.github.jnr" % "jnr-unixsocket" % "0.39.3" // BSD/ApacheV2/CPL/MIT as per https://github.com/akka/alpakka/issues/620#issuecomment-348727265
+        "com.github.jnr" % "jffi" % "1.4.7", // classifier "complete", // Is the classifier needed anymore?
+        "com.github.jnr" % "jnr-unixsocket" % "0.39.10" // BSD/ApacheV2/CPL/MIT as per https://github.com/akka/alpakka/issues/620#issuecomment-348727265
       )
   )
 

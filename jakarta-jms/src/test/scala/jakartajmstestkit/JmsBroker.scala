@@ -4,6 +4,8 @@
 
 package jakartajmstestkit
 
+import scala.annotation.nowarn
+
 import org.apache.activemq.artemis.api.core.management.QueueControl
 import org.apache.activemq.artemis.api.core.management.ResourceNames
 import org.apache.activemq.artemis.core.config.impl.ConfigurationImpl
@@ -45,6 +47,7 @@ class JmsBroker(val broker: EmbeddedActiveMQ) {
 
   def stop(): Unit = broker.getActiveMQServer.stop()
 
+  @nowarn("cat=deprecation") // ManagementService.getResource deprecated in Artemis 2.57
   def getQueueSize(queueName: String): Long = {
     val queueControl =
       broker.getActiveMQServer.getManagementService
