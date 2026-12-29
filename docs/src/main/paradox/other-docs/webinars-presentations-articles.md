@@ -31,7 +31,7 @@ presentation by Zahari Dichev, Scala UA, March 2019
 ## 2018
 
 [From overnight to always-on](https://www.youtube.com/watch?v=Ab_GLQk4OLE&list=PLKKQHTLcxDVYw23SBLzqcbWkhX-cCUTr0&index=37&t=0s)
-presentation at [Reactive Summit](https://www.reactivesummit.org/) by Enno Runne, October 2018
+presentation at Reactive Summit by Enno Runne, October 2018
 
 [Backoff and Retry Error-Handling for Akka Streams](https://blog.colinbreck.com/backoff-and-retry-error-handling-for-akka-streams/)
 blog by Colin Breck, October 2018
