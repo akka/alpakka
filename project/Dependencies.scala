@@ -122,8 +122,8 @@ object Dependencies {
       )
   )
 
-  val AzureCoreVersion = "1.61.0"
-  val AzureIdentityVersion = "1.19.0"
+  val AzureCoreVersion = "1.62.0"
+  val AzureIdentityVersion = "1.19.1"
 
   val AzureStorage = Seq(
     libraryDependencies ++= Seq(
